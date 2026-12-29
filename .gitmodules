@@ -1,0 +1,3 @@
+[submodule "hz12_libresdr_source"]
+	path = hz12_libresdr_source
+	url = https://github.com/hz12opensource/libresdr.git

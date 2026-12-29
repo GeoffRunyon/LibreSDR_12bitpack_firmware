@@ -1,0 +1,6 @@
+# Preserve exact byte line endings for boot configs and patch files
+# (U-Boot uEnv.txt breaks with DOS CRLF line endings)
+uEnv.txt -text
+boot.bif -text
+*.sh text eol=lf
+*.diff -text
